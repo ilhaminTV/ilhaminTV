@@ -5,6 +5,13 @@ plugins {
 version = project.mod_version
 group = project.maven_group
 
+// Maven Central limita a veces las descargas (error 429): usamos su copia en Google.
+repositories.configureEach { repo ->
+    if (repo instanceof MavenArtifactRepository && repo.url.toString().startsWith('https://repo.maven.apache.org/maven2')) {
+        repo.url = 'https://maven-central.storage-download.googleapis.com/maven2/'
+    }
+}
+
 base {
     archivesName = 'webswing-fabric-1.21.1'
 }
