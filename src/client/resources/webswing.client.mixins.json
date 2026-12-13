@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.webswing.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerTravelMixin",
+    "CameraMixin",
+    "GameRendererMixin",
+    "PlayerRendererMixin",
+    "HumanoidModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

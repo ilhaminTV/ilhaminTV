@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "webswing",
+  "version": "${version}",
+  "name": "Web Swing",
+  "description": "Columpiate con telarañas: físicas de péndulo y cámara cinemática.",
+  "authors": [
+    "webswing"
+  ],
+  "license": "MIT",
+  "icon": "assets/webswing/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.webswing.WebSwing"
+    ],
+    "client": [
+      "com.webswing.client.WebSwingClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "webswing.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

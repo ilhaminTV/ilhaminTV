@@ -1,0 +1,7 @@
+{
+  "item.webswing.web_shooter": "Web Shooters",
+  "item.webswing.web_shooter.tip1": "Hold right click to swing, release to fly",
+  "item.webswing.web_shooter.tip2": "Sneak + right click (or R): web zip",
+  "key.webswing.zip": "Web zip",
+  "category.webswing": "Web Swing"
+}
